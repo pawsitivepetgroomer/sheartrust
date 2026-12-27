@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+html{background:#FAF6F0}
+body{margin:0;background:#FAF6F0;color:#334155;font-family:Nunito,"Segoe UI",system-ui,sans-serif;font-size:17px;line-height:1.65;overflow-wrap:break-word}
+.wrap{width:min(760px,100% - 32px);margin-inline:auto}
+header{border-bottom:3px solid #E86F52}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0}
+.brand{display:inline-flex;align-items:center;gap:10px;color:#166060;font-family:Georgia,serif;font-size:1.35rem;font-weight:700;text-decoration:none}
+a{color:#166060;text-underline-offset:3px}
+a:hover{color:#1F7A7A}
+a:focus-visible,summary:focus-visible{outline:3px solid #E86F52;outline-offset:3px}
+.back{font-size:.95rem;font-weight:700}
+main{padding:36px 0 28px}
+h1,h2{font-family:Georgia,serif;color:#166060;line-height:1.25}
+h1{font-size:clamp(2rem,6vw,2.7rem);margin:0 0 8px}
+h2{font-size:1.3rem;margin:30px 0 8px}
+p,ul,ol{margin:0 0 14px}
+li{margin-bottom:6px}
+.meta{color:#64748b;font-size:.9rem;margin-bottom:28px}
+.button{display:inline-block;background:#1F7A7A;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;margin:4px 0 12px}
+.button:hover{background:#166060;color:#fff}
+details{background:#fff;border:1px solid #1F7A7A33;border-radius:14px;padding:14px 18px;margin:12px 0}
+summary{cursor:pointer;color:#166060;font-weight:700}
+details[open] summary{margin-bottom:12px}
+details :last-child{margin-bottom:0}
+.bottom{margin-top:36px;font-weight:700}
+.st-legal{background:#FAF6F0;border-top:1px solid #1F7A7A33;padding:18px 16px;text-align:center;font-family:Nunito,"Segoe UI",sans-serif;font-size:.9rem;color:#334155}
+.st-legal nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 22px;margin-bottom:6px}
+.st-legal a{color:#166060;font-weight:700;text-underline-offset:3px;padding:6px 2px;display:inline-block}
+.st-legal p{margin:0;color:#475569;line-height:1.5;font-size:.85rem}
+.st-legal a:focus-visible{outline:3px solid #E86F52;outline-offset:2px}
