@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1F7A7A" />
+  <meta name="description" content="Shop for Groomers: vetted salon tools and supplies chosen by Jessica Jean TerraNova, plus simple at-home care picks." />
+  <title>Shop for Groomers — Shear Trust</title>
+  <link rel="canonical" href="https://sheartrust.com/shop/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Shear Trust" />
+  <meta property="og:title" content="Shop for Groomers — Shear Trust" />
+  <meta property="og:description" content="Vetted salon tools and supplies chosen by Jessica Jean TerraNova." />
+  <meta property="og:url" content="https://sheartrust.com/shop/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&amp;family=Nunito:wght@500;700;800&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pine: #134e4a;
+      --teal: #0d9488;
+      --coral: #f97316;
+      --cream: #fffbf5;
+      --white: #fff;
+      --slate: #1e293b;
+      --muted: #475569;
+      --line: #eadfce;
+      --shadow: 0 18px 50px #134e4a1a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top left, #0d948814, transparent 28%), radial-gradient(circle at top right, #f9731614, transparent 24%), var(--cream);
+      color: var(--slate);
+      font-family: Nunito, "Segoe UI", sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+    a { color: var(--pine); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #E86F52; outline-offset: 3px; }
+    .wrap { width: min(760px, 100% - 32px); margin-inline: auto; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: #fffbf5eb;
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid #134e4a14;
+    }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--pine); text-decoration: none; font-weight: 800; }
+    .brand span { font-family: Fraunces, Georgia, serif; font-size: 1.2rem; }
+    .head-links { display: flex; align-items: center; gap: 14px; }
+    .head-links a { font-weight: 800; text-decoration: none; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 46px; padding: 10px 18px; border-radius: 999px;
+      background: var(--pine); color: #fff; text-decoration: none; font-weight: 800;
+    }
+    .btn:hover { background: #0f3f3c; color: #fff; }
+    .btn-light { background: #fff; color: var(--pine); box-shadow: inset 0 0 0 2px #134e4a29; }
+    .btn-light:hover { background: #f4fbf9; color: var(--pine); }
+    main { padding: 32px 0 20px; }
+    h1 { font-family: Fraunces, Georgia, serif; color: var(--pine); font-size: clamp(2rem, 6vw, 2.7rem); line-height: 1.15; margin: 0 0 8px; }
+    .lede { color: var(--muted); margin: 0 0 14px; }
+    .disclosure {
+      margin: 0 0 18px; padding: 10px 14px; border-radius: 14px;
+      background: #fff4e8; color: #9a3412; font-weight: 700; font-size: .95rem;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+    .pill {
+      min-height: 42px; border: 0; border-radius: 999px; padding: 8px 14px;
+      background: #f4fbf9; color: var(--pine); font: inherit; font-weight: 800; cursor: pointer;
+    }
+    .pill.is-active { background: var(--pine); color: #fff; }
+    details.group {
+      background: var(--white); border: 1px solid #1F7A7A22; border-radius: 18px;
+      box-shadow: var(--shadow); padding: 4px 16px; margin: 0 0 10px;
+    }
+    details.group summary {
+      cursor: pointer; color: var(--pine); font-weight: 800; padding: 12px 2px;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      list-style: none;
+    }
+    details.group summary::-webkit-details-marker { display: none; }
+    details.group summary::after { content: "+"; color: var(--coral); font-size: 1.3rem; font-weight: 800; }
+    details.group[open] summary::after { content: "–"; }
+    .count {
+      margin-left: auto; margin-right: 8px; color: var(--muted); font-size: .85rem; font-weight: 700;
+    }
+    ul.items { list-style: none; margin: 0 0 12px; padding: 0; }
+    ul.items li { padding: 10px 0; border-top: 1px solid var(--line); }
+    .kind { display: block; color: var(--muted); font-size: .82rem; font-weight: 700; }
+    .pick a { font-weight: 800; }
+    .paid { color: var(--muted); font-size: .85rem; font-weight: 700; white-space: nowrap; }
+    .callout {
+      margin-top: 22px; background: #fff; border-radius: 22px; box-shadow: var(--shadow);
+      padding: 20px; display: grid; gap: 10px;
+    }
+    .callout h2 { font-family: Fraunces, Georgia, serif; color: var(--pine); font-size: 1.35rem; margin: 0; }
+    .callout p { margin: 0; color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+    .st-legal { background: #FAF6F0; border-top: 1px solid #1F7A7A33; padding: 18px 16px; text-align: center; font-family: Nunito, "Segoe UI", sans-serif; font-size: .9rem; color: #334155; margin-top: 28px; }
+    .st-legal nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 22px; margin-bottom: 6px; }
+    .st-legal a { color: #166060; font-weight: 700; text-underline-offset: 3px; padding: 6px 2px; display: inline-block; }
+    .st-legal p { margin: 0; color: #475569; line-height: 1.5; font-size: .85rem; }
+    .st-legal a:focus-visible { outline: 3px solid #E86F52; outline-offset: 2px; }
+    @media (max-width: 520px) {
+      .head-links .home-link { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/favicon.svg" width="36" height="36" alt="" /><span>Shear Trust</span></a>
+      <div class="head-links">
+        <a class="home-link" href="/">Home</a>
+        <a class="btn" href="https://shear-network.apps.grok.bot">Open App</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Shop for Groomers</h1>
+    <p class="lede">Salon tools and supplies Jessica trusts, grouped so you can find what you need without the clutter.</p>
+    <p class="disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+
+    <div class="pills" role="toolbar" aria-label="Shop categories">
+      <button type="button" class="pill is-active" data-filter="all" aria-pressed="true">All</button> <button type="button" class="pill" data-filter="clippers" aria-pressed="false">Clippers &amp; Blades</button> <button type="button" class="pill" data-filter="shears" aria-pressed="false">Shears</button> <button type="button" class="pill" data-filter="brushes" aria-pressed="false">Brushes &amp; Combs</button> <button type="button" class="pill" data-filter="dryers" aria-pressed="false">Dryers &amp; Tables</button> <button type="button" class="pill" data-filter="nails" aria-pressed="false">Nails &amp; Safety</button> <button type="button" class="pill" data-filter="bathing" aria-pressed="false">Bathing &amp; Finishing</button> <button type="button" class="pill" data-filter="athome" aria-pressed="false">At-Home Care</button>
+    </div>
+
+    <details class="group" id="clippers" data-cat="clippers">
+      <summary>Clippers &amp; Blades <span class="count">8</span></summary>
+      <ul class="items">
+        <li>
+          <span class="kind">Professional detachable-blade clipper</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B06XF4PVX1/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Andis UltraEdge Super 2-Speed Detachable Blade Clipper, AGC2 (23280)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Quiet face/sanitary trimmer</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B01I078EC0/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Andis Slimline Pro Li Cordless T-Blade Trimmer (listing includes a blade brush)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Blade set: #10, #7F, #5F, #4F + spare #10</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0BNBGJVM2/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">DODAER 5-piece dog grooming blade set (#10 / #7F / #5F / #4F / #3F), compatible with Andis, Oster A5, and Wahl KM10</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">#30 or #40 blade (if snap-on combs need it)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B000TW3B9G/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Andis 64076 UltraEdge Detachable Blade, Size 40, 1/100 in ultra-close cut</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Snap-on / guard comb set</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B007ZTFTMS/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Andis Universal 8 Piece Large Comb Set, 12990</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Clipper oil</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B001BOISNU/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Andis Clippers Clipper Oil, Blue, 4 Fl Oz</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Blade coolant spray</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B000LNB8HK/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Andis 12750 Cool Care Plus 5-in-1 Clipper Spray, 15.5 oz Can</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Blade wash / disinfectant and a blade brush</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B000141JCS/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Oster Blade Wash, 18 ounces</a> <span class="paid">(paid link)</span></span>
+        </li>
+      </ul>
+    </details>
+    <details class="group" id="shears" data-cat="shears">
+      <summary>Shears <span class="count">8</span></summary>
+      <ul class="items">
+        <li>
+          <span class="kind">Straight professional shears, about 7–8.5 in</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B002FPHITY/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Kenchii Scorpion Shears, 8&quot; Straight</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Curved shears</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B07B7BJ9GV/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">HASHIMOTO Dog Grooming Curved Scissors, 6.5 inch, 30-degree curve</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Thinning / blending shears</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B09KDB4BX8/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Kenchii Scorpion Dog Grooming Scissors, 24 Tooth Thinning Shears</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Chunkers (optional)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B081YXCLHK/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Moontay 7&quot; Dog Grooming Chunkers Scissors, Straight, 17 Teeth</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Blunt-tip / safety-tip shears</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B01G88RCFS/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">U-Sky Professional Small Round Blunt Tip Dog Grooming Scissors for paws, face, foot pad, nose, and ear</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Shear oil and a storage case</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B097YY78NQ/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Professional Shear and Scissor Oil for Hair Stylists and Pet Groomers, 1 Fl Oz</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Stripping knife</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00OGLN6KA/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Mars Professional Dog Stripping Knife, Medium Slant Tooth with Tapered Edge, Right-Handed</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Finger stalls for stripping (optional)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00E1BY16I/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Show Tech Rubber Finger Stalls, blue</a> <span class="paid">(paid link)</span></span>
+        </li>
+      </ul>
+    </details>
+    <details class="group" id="brushes" data-cat="brushes">
+      <summary>Brushes &amp; Combs <span class="count">8</span></summary>
+      <ul class="items">
+        <li>
+          <span class="kind">Slicker brush, fine</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B07HMG64R2/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Chris Christensen Baby G Dog Slicker Brush, Coral, Small</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Slicker brush, slightly firmer</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00KAJQJ74/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Chris Christensen Big G Dog Slicker Brush, Coral, Large</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Pin brush with rounded pins</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002ARQYG/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Wire Pin Brush with Plastic Handle, Large</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Rubber curry or bristle brush</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002AR1A0/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">KONG ZoomGroom Dog Brush for Grooming and Shampooing, Red, Regular/Large</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Undercoat rake with rounded teeth</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0083TSC9G/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Double Row Undercoat Rake (rotating/rounded pins)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Deshedding tool</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B07PK5ZCZ6/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">FURminator Medium Dog Undercoat deShedding Tool for Long Hair</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Metal greyhound comb (wide and fine)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00O0WOJP6/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Andis Pet Premium Steel Comb, 7 1/2 Inches (80595)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Dematting comb</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002ARR2W/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Dog De-Matting Comb, serrated stainless steel, one size</a> <span class="paid">(paid link)</span></span>
+        </li>
+      </ul>
+    </details>
+    <details class="group" id="dryers" data-cat="dryers">
+      <summary>Dryers &amp; Tables <span class="count">14</span></summary>
+      <ul class="items">
+        <li>
+          <span class="kind">High-velocity dog dryer, variable speed, cool/low heat</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00JV33WJ8/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Flying Pig High Velocity Dog Pet Grooming Dryer w/Heater (Model: Flying One, Purple)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Quieter hand / face dryer</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0018KVHWQ/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">EasyClip Quiet Aire Dryer, Professional Animal Grooming, QD-1 (75310)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Hearing protection (ear muffs)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00OKUGZ0K/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">3M PELTOR Hearing Protection Optime 105 Earmuffs</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Soft ear wraps for dogs (optional)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00B0I5Z42/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Happy Hoodie The Original Dog &amp; Cat Calming Band for Noise &amp; Anxiety Relief (sizes listed on the page)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Adjustable grooming table with non-slip top</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B08C26HD7R/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Flying Pig Heavy Duty Dog Pet Hydraulic Lift Grooming Table</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Portable / van-safe table that can be secured</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B01JH88S5Y/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Yaheetech 32 Inch Foldable Dog Grooming Table, 220 lb capacity, adjustable arm, non-slip surface</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Grooming loop / noose, two sizes or a 2-pack</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B08JCJK4GM/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">CLCK 2 Pack Pet Dog Grooming Loops, 22-inch adjustable nylon restraint noose</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Groomer’s helper (optional second attachment)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00SVDWISK/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Groomers Helper Classic Starter Set (Black)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Folding ramp or pet steps</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0016HNU12/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">PetSafe Happy Ride Folding Dog Ramp (Solvit UltraLite)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Non-slip floor / anti-fatigue mat</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0797Q5HL7/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">ComfiLife Anti Fatigue Floor Mat, 3/4 Inch Thick, 20&quot; x 32&quot;, Black</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Water-resistant grooming smock or apron</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B01J29RLSI/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Ladybird Line 825 Zipper Water Resistant Grooming Smock</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Cushioned mat or thick towel</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0F9GZ5QX5/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Furhaven Orthopedic Dog Bed, Puffy Quilted Foam Mattress with Removable Washable Cover, Medium, Lagoon</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Grooming mannequin or practice coat</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B08BQZVQNC/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">AEOLUS Teddy Bear Grooming Practice Model Kit (Mannequin and Brown Fur) for Groomer Training</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Work-area thermometer</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B07WCR5Y4B/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">ThermoPro TP49 Digital Hygrometer Indoor Thermometer</a> <span class="paid">(paid link)</span></span>
+        </li>
+      </ul>
+    </details>
+    <details class="group" id="nails" data-cat="nails">
+      <summary>Nails &amp; Safety <span class="count">13</span></summary>
+      <ul class="items">
+        <li>
+          <span class="kind">Nail clippers, scissor-style, small</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002RJM8C/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Professional Dog Nail Trimmer, Standard, 5&quot; x 1.5&quot;</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Nail clippers, scissor-style, sized for your dog</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002ARQV4/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Professional Dog Nail Trimmer, Large, 6.6&quot; x 2&quot;</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Variable-speed nail grinder (optional)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B08YKFJ3FR/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Dremel 7350-PET Dog Nail Grinder, Pet Grooming Kit for Dogs &amp; Cats</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Styptic powder</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002H3RBU/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Miracle Care Kwik Stop Styptic Powder for Dogs, Cats, and Birds, 0.5 Ounce</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Slip lead</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B001B12R94/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Mendota Pet Slip Leash, 1/2 in x 6 ft, for large breeds (color: Blue on this listing)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Basket muzzles, multi-size set</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B005184AG6/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Baskerville Ultra Dog Muzzle, Size 6</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Optional face masks (dander/hair)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B095FJ36H2/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">3M Aura N95 Particulate Respirator, 9205PH-20-DC, Pack of 20</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Disposable nitrile gloves (box)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B07DM13D5S/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Medline FitGuard Touch Nitrile Exam Gloves, 100 Count, Medium, Blue, powder-free</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Salon first aid kit (or build from Module 31 Appendix C)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00T72ST0A/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Adventure Medical Kits Me &amp; My Dog Medical Kit, Human &amp; Canine First Aid</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Eyewash bottle, clearly marked</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B000MD6ERS/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Bausch + Lomb Advanced Eye Relief Eye Wash, 4 Fl Oz</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Spare gauze pads and self-adhesive wrap</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00S8HBEQG/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">3M Vetrap 4 inch x 5 yard Self-Adherent Bandage Wrap, Black (Pack of 6 Rolls)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Instant cold packs</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B07K338G1Y/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">McKesson Instant Cold Packs, 5 x 7 in</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Grab-and-go first aid bag</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B018ONRL2E/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Adventure Medical Kits Workin&#x27; Dog Medical Kit with QuikClot, compact canine field first aid kit</a> <span class="paid">(paid link)</span></span>
+        </li>
+      </ul>
+    </details>
+    <details class="group" id="bathing" data-cat="bathing">
+      <summary>Bathing &amp; Finishing <span class="count">15</span></summary>
+      <ul class="items">
+        <li>
+          <span class="kind">Handheld sprayer (if replacing)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0924CV8QM/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Filter Dog Shower Attachment for Bathtub Faucet — ON/OFF shower head with hose and adapters</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Non-slip tub mat</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0CYHJFRG3/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">PETHROOM Premium Non-Slip Dog Bath &amp; Grooming Table Mat for Tub, Sink &amp; Shower</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Bath towels, light color, absorbent</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0DWSZ4SVY/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Utopia Towels 6 Pack Bath Towel Set (27 x 54 Inches), 500 GSM 100% Ring Spun Cotton (White)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Washcloths / facial cloths</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B07CFRZHS5/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Amazon Basics Highly Absorbent Cotton Washcloths, 12 x 12 in, White, 12-Pack</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Gentle daily dog shampoo</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002IEYIE/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">earthbath Oatmeal &amp; Aloe Itch Relief Dog Shampoo, 16 Oz (1 Pack)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Dog conditioner</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00079PHV6/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">earthbath Oatmeal &amp; Aloe Conditioner, 16 Oz (1 Pack)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Pet-formulated detangling spray</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00II6XPOQ/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Chris Christensen Ice on Ice Detangler and Finishing Dog Spray, 16 oz, Ready to Use</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Dilution / spray bottles and waterproof labels</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0BZ58YTP6/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Vine Creations Glass Spray Bottles, 2 Pack, 16 oz, with Waterproof Labels</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Measuring cups</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00M2JVTZ2/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Pyrex 4 Piece Glass Measuring Cup Set (1-Cup, 2-Cup, 4-Cup, and 8-Cup)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Timer or simple wall clock</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B07353HZX6/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">AmazonBasics Simple Digital Kitchen Timer with Stop clock (battery included)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Pet ear cleaner for the outer ear</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B074P6C27C/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">EPIOTIC Advanced 8 oz Ear Cleanser by Virbac</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Cotton balls or pads</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B09542G9ZN/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Amazon Essentials 100% Cotton Rounds, 100 Count</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Eye-safe wipe or soft cloth</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0FB16X7TH/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Burt&#x27;s Bees for Pets Eye and Ear Cleansing Wipes, Fragrance-Free, 100 Count</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Pet toothpaste (no human toothpaste)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B01L4SGBSQ/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Virbac C.E.T. Enzymatic Toothpaste for dogs and cats, Poultry, 2.5 oz</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Soft dog toothbrushes (pack)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B01D6R1F6G/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Pet Republique Dog Toothbrush Set of 6, dual-headed, soft bristles</a> <span class="paid">(paid link)</span></span>
+        </li>
+      </ul>
+    </details>
+    <details class="group" id="athome" data-cat="athome">
+      <summary>At-Home Care <span class="count">12</span></summary>
+      <ul class="items">
+        <li>
+          <span class="kind">Nail clippers, scissor-style, sized for your dog</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002ARQV4/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Professional Dog Nail Trimmer, Large, 6.6&quot; x 2&quot;</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Variable-speed nail grinder (optional)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B08YKFJ3FR/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Dremel 7350-PET Dog Nail Grinder, Pet Grooming Kit for Dogs &amp; Cats</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Styptic powder</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002H3RBU/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Miracle Care Kwik Stop Styptic Powder for Dogs, Cats, and Birds, 0.5 Ounce</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Pet ear cleaner for the outer ear</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B074P6C27C/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">EPIOTIC Advanced 8 oz Ear Cleanser by Virbac</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Gentle daily dog shampoo</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002IEYIE/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">earthbath Oatmeal &amp; Aloe Itch Relief Dog Shampoo, 16 Oz (1 Pack)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Rubber curry or bristle brush</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002AR1A0/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">KONG ZoomGroom Dog Brush for Grooming and Shampooing, Red, Regular/Large</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Fine slicker brush</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B000NGS15M/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Dog Soft Slicker Brush, Large, 6.75&quot; x 4.375&quot;</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Metal greyhound comb (wide and fine)</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00O0WOJP6/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Andis Pet Premium Steel Comb, 7 1/2 Inches (80595)</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Pet-formulated detangling spray</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B00II6XPOQ/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Chris Christensen Ice on Ice Detangler and Finishing Dog Spray, 16 oz, Ready to Use</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Dematting comb</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002ARR2W/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Dog De-Matting Comb, serrated stainless steel, one size</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Pin brush with rounded pins</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0002ARQYG/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Wire Pin Brush with Plastic Handle, Large</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Undercoat rake with rounded teeth</span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0083TSC9G/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Coastal Pet Safari Double Row Undercoat Rake (rotating/rounded pins)</a> <span class="paid">(paid link)</span></span>
+        </li>
+      </ul>
+    </details>
+
+    <section class="callout">
+      <h2>More supplies and curriculum</h2>
+      <p>See Jessica’s full supplies and curriculum hub, or head back to the Shear Trust app.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="https://www.pawsitivepetgroomer.com/supplies/">Full supplies &amp; curriculum hub</a>
+        <a class="btn" href="https://shear-network.apps.grok.bot">Open the Shear Trust App</a>
+      </div>
+    </section>
+  </main>
+  <footer class="st-legal">
+    <nav aria-label="Legal and support">
+      <a href="/shop/">Shop for Groomers</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/support/">Support</a>
+      <a href="/terms/">Terms of Service</a>
+    </nav>
+    <p>© 2026 Shear Trust · Jessica Jean LLC</p>
+  </footer>
+  <script>
+    (function () {
+      var pills = document.querySelectorAll(".pill");
+      var groups = document.querySelectorAll("details.group");
+      pills.forEach(function (pill) {
+        pill.addEventListener("click", function () {
+          var filter = pill.getAttribute("data-filter");
+          pills.forEach(function (p) {
+            var on = p === pill;
+            p.classList.toggle("is-active", on);
+            p.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+          groups.forEach(function (g) {
+            var show = filter === "all" || g.getAttribute("data-cat") === filter;
+            g.hidden = !show;
+            if (filter !== "all" && show) g.open = true;
+            if (filter === "all") g.open = false;
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
