@@ -5,19 +5,19 @@
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#1F7A7A" />
-  <meta name="description" content="Shop for Groomers: vetted salon tools and supplies chosen by Jessica Jean TerraNova, plus simple at-home care picks." />
-  <title>Shop for Groomers — Shear Trust</title>
+  <meta name="description" content="Groomer Shopping: vetted salon tools and supplies chosen by Jessica Jean TerraNova, plus simple at-home care picks." />
+  <title>Groomer Shopping | Shear Trust</title>
   <link rel="canonical" href="https://sheartrust.com/shop/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Shear Trust" />
-  <meta property="og:title" content="Shop for Groomers — Shear Trust" />
+  <meta property="og:title" content="Groomer Shopping | Shear Trust" />
   <meta property="og:description" content="Vetted salon tools and supplies chosen by Jessica Jean TerraNova." />
   <meta property="og:url" content="https://sheartrust.com/shop/" />
   <meta property="og:image" content="https://sheartrust.com/assets/shear-trust-logo.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1024" />
   <meta property="og:image:height" content="1024" />
-  <meta property="og:image:alt" content="Shear Trust — Groomer Network logo" />
+  <meta property="og:image:alt" content="Shear Trust | Groomer Network logo" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&amp;family=Nunito:wght@500;700;800&amp;display=swap" rel="stylesheet" />
@@ -141,6 +141,19 @@
     @media (max-width: 520px) {
       .partner-toggle { justify-self: stretch; padding: 10px 12px; font-size: .9rem; gap: 8px; }
     }
+    .creator-card { margin: 22px 0 0; background: #FFFBF5; border: 1px solid var(--line); border-top: 4px solid #E86F52; }
+    .creator-card h2, .suggest-card h2 { line-height: 1.2; font-size: clamp(1.35rem, 4vw, 1.7rem); }
+    .supplies-divider { margin: 36px 0 18px; padding-top: 28px; border-top: 2px solid var(--line); }
+    .supplies-divider h2 { font-family: Fraunces, Georgia, serif; color: var(--pine); font-size: clamp(1.45rem, 4vw, 1.85rem); line-height: 1.2; margin: 0; }
+    .suggest-card { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--pine); }
+    .community-card [hidden] { display: none !important; }
+    .community-card .partner-toggle { max-width: 100%; }
+    .community-card .partner-email { overflow-wrap: anywhere; margin-top: 20px; }
+    #attire summary { align-items: center; }
+    .pills .pill { max-width: 100%; line-height: 1.3; }
+    @media (min-width: 600px) {
+      .creator-card, .suggest-card { padding: 28px; }
+    }
   </style>
   <link rel="stylesheet" href="/assets/shear-trust-brand.css" />
 </head>
@@ -155,14 +168,115 @@
     </div>
   </header>
   <main class="wrap">
-    <h1>Shop for Groomers</h1>
+    <h1>Groomer Shopping</h1>
     <p class="lede">Salon tools and supplies Jessica trusts, grouped so you can find what you need without the clutter.</p>
+
+    <section class="callout community-card creator-card" id="creators" aria-labelledby="creators-title">
+      <h2 id="creators-title">Independent Grooming Creators, tell us about your brand</h2>
+      <p>Are you a creator? Do you make clothes, smocks, bows, bandanas, tools, or grooming goodies for fellow groomers? Support independent groomer makers first, or drop your shop link below to be featured.</p>
+      <button type="button" class="btn partner-toggle" id="creator-toggle" aria-expanded="false" aria-controls="creator-panel">Post Your Creator Link</button>
+      <div class="partner-panel" id="creator-panel" hidden>
+        <form class="partner-form community-form" id="creator-form" data-subject="Shear Trust Independent Creator Listing" action="https://formsubmit.co/sheartrustnetwork@gmail.com" method="POST">
+          <div class="partner-row">
+            <label for="creator-shop">Creator / Shop Name (required)
+              <input id="creator-shop" name="creatorShopName" type="text" autocomplete="organization" required maxlength="150" />
+            </label>
+            <label for="creator-name">Your Name (required)
+              <input id="creator-name" name="name" type="text" autocomplete="name" required maxlength="150" />
+            </label>
+          </div>
+          <div class="partner-row">
+            <label for="creator-email">Email (required)
+              <input id="creator-email" name="email" type="email" autocomplete="email" required maxlength="254" />
+            </label>
+            <label for="creator-category">What You Make (required)
+              <select id="creator-category" name="whatYouMake" required>
+                <option value="">Select what you make</option>
+                <option>Clothes &amp; Smocks</option>
+                <option>Bows &amp; Bandanas</option>
+                <option>Grooming Gear &amp; Cases</option>
+                <option>Salon Decor</option>
+                <option>Education &amp; Templates</option>
+                <option>Other</option>
+              </select>
+            </label>
+          </div>
+          <label for="creator-link">Shop Link URL (required)
+            <input id="creator-link" name="shopLink" type="url" inputmode="url" autocomplete="url" placeholder="https://yourshop.com" pattern="https?://.+" title="Enter a full link starting with https:// or http://" required maxlength="500" />
+          </label>
+          <label for="creator-note">Short Note (optional)
+            <textarea id="creator-note" name="note" rows="3" maxlength="2000"></textarea>
+          </label>
+          <p class="partner-error community-error" role="alert" hidden></p>
+          <button type="submit" class="btn partner-submit">Submit Creator Link</button>
+        </form>
+        <div class="partner-success community-success" role="status" tabindex="-1" hidden>
+          <h3>Thank you for sharing your shop!</h3>
+          <p>We received your creator link and will review it for featuring.</p>
+        </div>
+        <p class="partner-email">Prefer email? <a href="mailto:sheartrustnetwork@gmail.com?subject=Shear%20Trust%20Independent%20Creator%20Listing">Email Shear Trust directly</a></p>
+      </div>
+    </section>
+
+    <div class="supplies-divider" id="supplies">
+      <h2>Everyday Grooming Supplies &amp; Gear</h2>
+    </div>
+
     <p class="disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
     <p class="partner-jump">Are you a brand? <a href="#partner">Partner With Us / Feature Your Brand</a></p>
-
     <div class="pills" role="toolbar" aria-label="Shop categories">
-      <button type="button" class="pill is-active" data-filter="all" aria-pressed="true">All</button> <button type="button" class="pill" data-filter="clippers" aria-pressed="false">Clippers &amp; Blades</button> <button type="button" class="pill" data-filter="shears" aria-pressed="false">Shears</button> <button type="button" class="pill" data-filter="brushes" aria-pressed="false">Brushes &amp; Combs</button> <button type="button" class="pill" data-filter="dryers" aria-pressed="false">Dryers &amp; Tables</button> <button type="button" class="pill" data-filter="nails" aria-pressed="false">Nails &amp; Safety</button> <button type="button" class="pill" data-filter="bathing" aria-pressed="false">Bathing &amp; Finishing</button> <button type="button" class="pill" data-filter="athome" aria-pressed="false">At-Home Care</button>
+      <button type="button" class="pill is-active" data-filter="all" aria-pressed="true">All</button> <button type="button" class="pill" data-filter="attire" aria-pressed="false">Attire, Protective Wear &amp; Nets</button> <button type="button" class="pill" data-filter="clippers" aria-pressed="false">Clippers &amp; Blades</button> <button type="button" class="pill" data-filter="shears" aria-pressed="false">Shears</button> <button type="button" class="pill" data-filter="brushes" aria-pressed="false">Brushes &amp; Combs</button> <button type="button" class="pill" data-filter="dryers" aria-pressed="false">Dryers &amp; Tables</button> <button type="button" class="pill" data-filter="nails" aria-pressed="false">Nails &amp; Safety</button> <button type="button" class="pill" data-filter="bathing" aria-pressed="false">Bathing &amp; Finishing</button> <button type="button" class="pill" data-filter="athome" aria-pressed="false">At-Home Care</button>
     </div>
+
+    <details class="group" id="attire" data-cat="attire">
+      <summary>Grooming Attire, Protective Wear &amp; Deshedding Nets <span class="count">11</span></summary>
+      <ul class="items">
+        <li>
+          <span class="kind">Grooming attire</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=water+resistant+dog+grooming+smocks&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Water resistant grooming smocks</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Grooming attire</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=dog+grooming+pants&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Grooming pants</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Grooming attire</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=waterproof+dog+grooming+aprons&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Waterproof aprons</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Protective wear</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=dog+grooming+goggles&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Grooming goggles</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Protective wear</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=protective+safety+glasses&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Protective safety glasses</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Protective wear</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=noise+reducing+ear+protection+muffs&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Ear protection and muffs</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Protective wear</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=protective+face+shields&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Face shields</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Protective wear</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=grooming+face+masks&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Grooming face masks</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Deshedding nets and head protection</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=dog+deshedding+hair+net&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Deshedding hair nets</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Deshedding nets and head protection</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=dog+blowout+face+head+protection+net&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Blowout face and head protection nets</a> <span class="paid">(paid link)</span></span>
+        </li>
+        <li>
+          <span class="kind">Deshedding nets and head protection</span>
+          <span class="pick"><a href="https://www.amazon.com/s?k=dog+grooming+snood+happy+hoodie&amp;tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Grooming snoods and happy hoodies</a> <span class="paid">(paid link)</span></span>
+        </li>
+      </ul>
+    </details>
 
     <details class="group" id="clippers" data-cat="clippers">
       <summary>Clippers &amp; Blades <span class="count">8</span></summary>
@@ -398,7 +512,7 @@
       <ul class="items">
         <li>
           <span class="kind">Handheld sprayer (if replacing)</span>
-          <span class="pick"><a href="https://www.amazon.com/dp/B0924CV8QM/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Filter Dog Shower Attachment for Bathtub Faucet — ON/OFF shower head with hose and adapters</a> <span class="paid">(paid link)</span></span>
+          <span class="pick"><a href="https://www.amazon.com/dp/B0924CV8QM/?tag=pawsitivepetg-20" target="_blank" rel="sponsored nofollow noopener">Filter Dog Shower Attachment for Bathtub Faucet, ON/OFF shower head with hose and adapters</a> <span class="paid">(paid link)</span></span>
         </li>
         <li>
           <span class="kind">Non-slip tub mat</span>
@@ -520,6 +634,37 @@
         <a class="btn" href="/#join">Join Early Access</a>
       </div>
     </section>
+    <section class="callout community-card suggest-card" id="suggestions" aria-labelledby="suggestions-title">
+      <h2 id="suggestions-title">What Other Groomers Suggest</h2>
+      <p>Have a favorite grooming tool, product, or brand you swear by? Share what you use and why you love it so fellow groomers can discover trusted picks.</p>
+      <button type="button" class="btn partner-toggle" id="suggest-toggle" aria-expanded="false" aria-controls="suggest-panel">Share Your Suggestion</button>
+      <div class="partner-panel" id="suggest-panel" hidden>
+        <form class="partner-form community-form" id="suggest-form" data-subject="Shear Trust Groomer Product Suggestion" action="https://formsubmit.co/sheartrustnetwork@gmail.com" method="POST">
+          <label for="suggest-product">Product or Brand Name (required)
+            <input id="suggest-product" name="productOrBrand" type="text" required maxlength="150" />
+          </label>
+          <label for="suggest-reason">Why Do You Recommend It? (required)
+            <textarea id="suggest-reason" name="reason" rows="4" required maxlength="2000"></textarea>
+          </label>
+          <div class="partner-row">
+            <label for="suggest-link">Where to Find It / Link (optional)
+              <input id="suggest-link" name="whereToFind" type="text" maxlength="500" />
+            </label>
+            <label for="suggest-name">Your Name &amp; City/State (optional)
+              <input id="suggest-name" name="nameAndLocation" type="text" maxlength="150" />
+            </label>
+          </div>
+          <p class="partner-error community-error" role="alert" hidden></p>
+          <button type="submit" class="btn partner-submit">Send Suggestion</button>
+        </form>
+        <div class="partner-success community-success" role="status" tabindex="-1" hidden>
+          <h3>Thank you for your suggestion!</h3>
+          <p>We received your recommendation and will review it to share with fellow groomers.</p>
+        </div>
+        <p class="partner-email">Prefer email? <a href="mailto:sheartrustnetwork@gmail.com?subject=Shear%20Trust%20Groomer%20Product%20Suggestion">Email Shear Trust directly</a></p>
+      </div>
+    </section>
+
     <section class="callout partner-card" id="partner" aria-labelledby="partner-title">
       <h2 id="partner-title">Partner With Us / Feature Your Brand</h2>
       <p>Are you a grooming tool, shampoo, salon equipment, software, or education brand? We feature trusted companies that support groomers across all 50 states.</p>
@@ -549,6 +694,7 @@
               <option>Featured Brand Partner Spot</option>
               <option>Sponsored Education or Giveaway</option>
               <option>Member Discount Code</option>
+              <option>Independent Grooming Creator</option>
               <option>Other</option>
             </select>
           </label>
@@ -569,7 +715,7 @@
   </main>
   <footer class="st-legal">
     <nav aria-label="Legal and support">
-      <a href="/shop/">Shop for Groomers</a>
+      <a href="/shop/">Groomer Shopping</a>
       <a href="/privacy/">Privacy Policy</a>
       <a href="/support/">Support</a>
       <a href="/terms/">Terms of Service</a>
@@ -668,6 +814,81 @@
           submit.disabled = false;
           submit.textContent = "Send Partnership Inquiry";
         }
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      document.querySelectorAll(".community-card").forEach(function (card) {
+        var toggle = card.querySelector(".partner-toggle");
+        var panel = document.getElementById(toggle.getAttribute("aria-controls"));
+        var form = card.querySelector("form");
+        var error = card.querySelector(".community-error");
+        var success = card.querySelector(".community-success");
+        var submit = form.querySelector('button[type="submit"]');
+        var label = submit.textContent;
+        var sending = false;
+
+        toggle.addEventListener("click", function () {
+          var open = toggle.getAttribute("aria-expanded") !== "true";
+          toggle.setAttribute("aria-expanded", String(open));
+          panel.hidden = !open;
+        });
+
+        function showError(message) {
+          error.textContent = message;
+          error.hidden = false;
+        }
+
+        form.addEventListener("submit", async function (event) {
+          event.preventDefault();
+          if (sending) return;
+          error.hidden = true;
+          var payload = {};
+          var missing = false;
+          new FormData(form).forEach(function (value, key) {
+            payload[key] = String(value).trim();
+          });
+          form.querySelectorAll("[required]").forEach(function (field) {
+            if (!payload[field.name]) missing = true;
+          });
+          if (missing) {
+            showError("Please fill in all required fields.");
+            return;
+          }
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+          payload._subject = form.getAttribute("data-subject");
+          payload._template = "table";
+          payload._captcha = "false";
+          if (payload.email) payload._replyto = payload.email;
+          sending = true;
+          submit.disabled = true;
+          submit.textContent = "Sending…";
+          try {
+            var response = await fetch("https://formsubmit.co/ajax/sheartrustnetwork@gmail.com", {
+              method: "POST",
+              headers: { "Content-Type": "application/json", "Accept": "application/json" },
+              body: JSON.stringify(payload)
+            });
+            var result = await response.json().catch(function () { return {}; });
+            if (!response.ok || !(result.success === true || result.success === "true")) {
+              throw new Error("send failed");
+            }
+            form.reset();
+            form.hidden = true;
+            success.hidden = false;
+            success.focus();
+          } catch (e) {
+            showError("Sorry, we couldn't send this just now. Please try again or email us directly below.");
+          } finally {
+            sending = false;
+            submit.disabled = false;
+            submit.textContent = label;
+          }
+        });
       });
     })();
   </script>
