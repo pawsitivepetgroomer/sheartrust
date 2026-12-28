@@ -1,0 +1,26 @@
+.founder-updated{width:100%;max-width:800px;margin-inline:auto;padding:24px 20px;gap:0;background:#fffbf5;border:1px solid #eadfce;border-top:4px solid #E86F52;grid-template-columns:minmax(0,1fr)}
+.founder-updated>.eyebrow{margin:0 0 10px;color:#134e4a}
+.founder-updated .founder-name{margin:0 0 6px;color:#134e4a;font-size:clamp(1.9rem,5vw,2.6rem)}
+.founder-updated .founder-role{margin:0 0 18px;color:#134e4a;font-weight:500;font-size:.98rem;line-height:1.5}
+.founder-updated .founder-bio{margin:0 0 22px;color:#334155;font-size:1.02rem;line-height:1.7}
+.founder-updated .founder-bio strong{display:inline;color:#134e4a;font-size:inherit;font-weight:800}
+.founder-letter{min-width:0;background:#FAF6F0;border:1px solid #eadfce;border-radius:16px}
+.founder-letter>summary{-webkit-tap-highlight-color:transparent;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:12px 18px;cursor:pointer;list-style:none;color:#134e4a;font-weight:800;line-height:1.35;border-radius:16px}
+.founder-letter>summary::-webkit-details-marker{display:none}
+.founder-letter>summary::after{content:"";flex:0 0 auto;width:8px;height:8px;border-right:2px solid #E86F52;border-bottom:2px solid #E86F52;transform:translateY(-2px) rotate(45deg);margin-right:3px;transition:transform .15s}
+.founder-letter[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+@media(hover:hover){.founder-letter>summary:hover{background:#f8ede3}}
+.founder-letter>summary:focus-visible,.founder-updated .founder-curriculum:focus-visible{outline:3px solid #E86F52;outline-offset:3px}
+.founder-letter-text{margin:0 18px;padding:20px 0 22px;border-top:1px solid #eadfce;color:#334155;font-size:1rem;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;text-align:left}
+.founder-updated a.founder-curriculum{justify-self:start;margin-top:10px;color:#134e4a;font-size:.9rem;text-decoration:underline;text-decoration-color:#E86F52;text-underline-offset:4px}
+@media(min-width:760px){
+ .founder-updated{padding:38px 42px}
+ .founder-updated .founder-bio,.founder-letter-text{font-size:1.06rem}
+ .founder-letter-text{margin:0 24px;padding:24px 0 26px}
+ .founder-letter>summary{padding:14px 24px}
+}
+@media(prefers-reduced-motion:reduce){.founder-letter>summary::after{transition:none}}
+.founder-updated em{font-style:italic;font-synthesis:style}
+.founder-updated .founder-role{text-wrap:balance}
+@media(min-width:360px) and (max-width:480px){.founder-updated .founder-role{font-size:.84rem}}
+@media(max-width:359px){.founder-updated .founder-role{font-size:.8rem}}
