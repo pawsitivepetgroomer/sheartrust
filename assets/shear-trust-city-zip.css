@@ -1,3 +1,7 @@
 .st-form-zip{display:grid;gap:6px;min-width:0}
 .st-form-zip label,.st-form-zip input{min-width:0;max-width:100%}
 .st-form-zip .field-note{margin:0;line-height:1.5}
+.st-form-cert textarea{width:100%;min-width:0;max-width:100%;min-height:110px;resize:vertical;font:inherit;font-weight:500;line-height:1.5;color:var(--slate);background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.st-form-cert textarea:focus-visible{outline:2px solid #134e4a;outline-offset:1px}
+.st-form-cert .field-note{margin:0;line-height:1.5}
+.confirmation p{overflow-wrap:anywhere}
