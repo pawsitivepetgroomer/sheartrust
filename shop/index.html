@@ -112,6 +112,35 @@
     @media (max-width: 520px) {
       .head-links .home-link { display: none; }
     }
+    .partner-jump { margin: -6px 0 18px; font-size: .95rem; color: var(--muted); }
+    .partner-jump a { font-weight: 800; display: inline-block; padding: 4px 0; }
+    .partner-card { scroll-margin-top: 100px; background: #FFFBF5; border: 1px solid var(--line); border-top: 4px solid #E86F52; }
+    .partner-card h2 { line-height: 1.2; font-size: clamp(1.35rem, 4vw, 1.7rem); }
+    .partner-toggle { justify-self: start; border: 0; font: inherit; font-weight: 800; cursor: pointer; margin-top: 6px; gap: 10px; text-align: center; }
+    .partner-toggle::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); flex: 0 0 auto; }
+    .partner-toggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(225deg); }
+    .partner-panel { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 18px; }
+    .partner-card [hidden] { display: none !important; }
+    .partner-form { display: grid; gap: 16px; }
+    .partner-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .partner-form label { display: grid; gap: 6px; min-width: 0; color: var(--pine); font-weight: 800; font-size: .95rem; }
+    .partner-form input, .partner-form select, .partner-form textarea { width: 100%; min-width: 0; min-height: 48px; border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; background: #fff; color: var(--slate); font: inherit; font-weight: 500; }
+    .partner-form textarea { resize: vertical; min-height: 110px; }
+    .partner-form input:focus-visible, .partner-form select:focus-visible, .partner-form textarea:focus-visible { outline: 2px solid var(--pine); outline-offset: 1px; }
+    .partner-submit { border: 0; font: inherit; font-weight: 800; cursor: pointer; justify-self: start; }
+    .partner-submit:disabled { opacity: .65; cursor: wait; }
+    .partner-card .partner-error { color: #b91c1c; font-weight: 700; font-size: .95rem; }
+    .partner-card .partner-email { margin-top: 14px; font-size: .9rem; }
+    .partner-email a { display: inline-block; padding: 4px 0; font-weight: 800; }
+    .partner-success { background: #f4fbf9; border-radius: 14px; padding: 16px; }
+    .partner-success h3 { margin: 0 0 6px; color: var(--pine); font-family: Fraunces, Georgia, serif; }
+    @media (min-width: 600px) {
+      .partner-card { padding: 28px; }
+      .partner-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .partner-toggle { justify-self: stretch; padding: 10px 12px; font-size: .9rem; gap: 8px; }
+    }
   </style>
   <link rel="stylesheet" href="/assets/shear-trust-brand.css" />
 </head>
@@ -129,6 +158,7 @@
     <h1>Shop for Groomers</h1>
     <p class="lede">Salon tools and supplies Jessica trusts, grouped so you can find what you need without the clutter.</p>
     <p class="disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+    <p class="partner-jump">Are you a brand? <a href="#partner">Partner With Us / Feature Your Brand</a></p>
 
     <div class="pills" role="toolbar" aria-label="Shop categories">
       <button type="button" class="pill is-active" data-filter="all" aria-pressed="true">All</button> <button type="button" class="pill" data-filter="clippers" aria-pressed="false">Clippers &amp; Blades</button> <button type="button" class="pill" data-filter="shears" aria-pressed="false">Shears</button> <button type="button" class="pill" data-filter="brushes" aria-pressed="false">Brushes &amp; Combs</button> <button type="button" class="pill" data-filter="dryers" aria-pressed="false">Dryers &amp; Tables</button> <button type="button" class="pill" data-filter="nails" aria-pressed="false">Nails &amp; Safety</button> <button type="button" class="pill" data-filter="bathing" aria-pressed="false">Bathing &amp; Finishing</button> <button type="button" class="pill" data-filter="athome" aria-pressed="false">At-Home Care</button>
@@ -490,6 +520,52 @@
         <a class="btn" href="/#join">Join Early Access</a>
       </div>
     </section>
+    <section class="callout partner-card" id="partner" aria-labelledby="partner-title">
+      <h2 id="partner-title">Partner With Us / Feature Your Brand</h2>
+      <p>Are you a grooming tool, shampoo, salon equipment, software, or education brand? We feature trusted companies that support groomers across all 50 states.</p>
+      <button type="button" class="btn partner-toggle" id="partner-toggle" aria-expanded="false" aria-controls="partner-panel">Partner With Us / Feature Your Brand</button>
+      <div class="partner-panel" id="partner-panel" hidden>
+        <form class="partner-form" id="partner-form" action="https://formsubmit.co/sheartrustnetwork@gmail.com" method="POST">
+          <div class="partner-row">
+            <label for="partner-brand">Brand / Company Name (required)
+              <input id="partner-brand" name="brand" type="text" autocomplete="organization" required maxlength="150" />
+            </label>
+            <label for="partner-name">Your Name (required)
+              <input id="partner-name" name="name" type="text" autocomplete="name" required maxlength="150" />
+            </label>
+          </div>
+          <div class="partner-row">
+            <label for="partner-email">Work Email (required)
+              <input id="partner-email" name="email" type="email" autocomplete="email" required maxlength="254" />
+            </label>
+            <label for="partner-website">Website or Social Link (optional)
+              <input id="partner-website" name="website" type="text" autocomplete="url" placeholder="https:// or @yourbrand" maxlength="300" />
+            </label>
+          </div>
+          <label for="partner-interest">Partnership Interest
+            <select id="partner-interest" name="partnershipInterest" required>
+              <option value="">Select a partnership interest</option>
+              <option>Direct Affiliate Program</option>
+              <option>Featured Brand Partner Spot</option>
+              <option>Sponsored Education or Giveaway</option>
+              <option>Member Discount Code</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label for="partner-message">Short Message / What You Offer (optional)
+            <textarea id="partner-message" name="message" rows="4" maxlength="2000"></textarea>
+          </label>
+          <p class="partner-error" id="partner-error" role="alert" hidden></p>
+          <button type="submit" class="btn partner-submit" id="partner-submit">Send Partnership Inquiry</button>
+        </form>
+        <div class="partner-success" id="partner-success" role="status" tabindex="-1" hidden>
+          <h3>Thank you for reaching out!</h3>
+          <p>We received your partnership inquiry and will be in touch by email.</p>
+        </div>
+        <p class="partner-email">Prefer email? <a href="mailto:sheartrustnetwork@gmail.com?subject=Shear%20Trust%20Brand%20Partnership">Email Shear Trust directly</a></p>
+      </div>
+    </section>
+
   </main>
   <footer class="st-legal">
     <nav aria-label="Legal and support">
@@ -519,6 +595,79 @@
             if (filter === "all") g.open = false;
           });
         });
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var toggle = document.getElementById("partner-toggle");
+      var panel = document.getElementById("partner-panel");
+      var form = document.getElementById("partner-form");
+      var error = document.getElementById("partner-error");
+      var submit = document.getElementById("partner-submit");
+      var success = document.getElementById("partner-success");
+      var sending = false;
+
+      toggle.addEventListener("click", function () {
+        var open = toggle.getAttribute("aria-expanded") !== "true";
+        toggle.setAttribute("aria-expanded", String(open));
+        panel.hidden = !open;
+      });
+
+      function showError(message) {
+        error.textContent = message;
+        error.hidden = false;
+      }
+
+      form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+        if (sending) return;
+        error.hidden = true;
+        var data = new FormData(form);
+        function value(key) { return String(data.get(key) || "").trim(); }
+        if (!value("brand") || !value("name") || !value("email") || !value("partnershipInterest")) {
+          showError("Please fill in your brand or company name, your name, work email, and partnership interest.");
+          return;
+        }
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        sending = true;
+        submit.disabled = true;
+        submit.textContent = "Sending…";
+        try {
+          var response = await fetch("https://formsubmit.co/ajax/sheartrustnetwork@gmail.com", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({
+              brand: value("brand"),
+              name: value("name"),
+              email: value("email"),
+              website: value("website"),
+              partnershipInterest: value("partnershipInterest"),
+              message: value("message"),
+              _subject: "Shear Trust Brand Partnership Inquiry",
+              _template: "table",
+              _captcha: "false",
+              _replyto: value("email")
+            })
+          });
+          var result = await response.json().catch(function () { return {}; });
+          if (!response.ok || !(result.success === true || result.success === "true")) {
+            throw new Error("send failed");
+          }
+          form.reset();
+          form.hidden = true;
+          success.hidden = false;
+          success.focus();
+        } catch (e) {
+          showError("Sorry, we couldn't send your inquiry just now. Please try again or email us directly below.");
+        } finally {
+          sending = false;
+          submit.disabled = false;
+          submit.textContent = "Send Partnership Inquiry";
+        }
       });
     })();
   </script>
