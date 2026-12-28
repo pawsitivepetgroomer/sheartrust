@@ -1,0 +1,3 @@
+.st-form-zip{display:grid;gap:6px;min-width:0}
+.st-form-zip label,.st-form-zip input{min-width:0;max-width:100%}
+.st-form-zip .field-note{margin:0;line-height:1.5}
