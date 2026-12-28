@@ -24,3 +24,4 @@
 .founder-updated .founder-role{text-wrap:balance}
 @media(min-width:360px) and (max-width:480px){.founder-updated .founder-role{font-size:.84rem}}
 @media(max-width:359px){.founder-updated .founder-role{font-size:.8rem}}
+.founder-letter-bullet{display:inline-block;width:100%;padding-left:1.1em;text-indent:-1.1em;vertical-align:top}
