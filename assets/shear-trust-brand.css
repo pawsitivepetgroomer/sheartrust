@@ -1,0 +1,28 @@
+.site-header .logo-mark{display:flex;align-items:center;justify-content:center;flex:0 0 auto;width:48px;height:48px;overflow:hidden;border-radius:12px}
+.site-header .logo-mark img{display:block;width:48px;height:48px;object-fit:contain;border-radius:12px}
+a.brand img{display:block;flex:0 0 auto;width:44px;height:44px;object-fit:contain;border-radius:12px}
+.why-shear-trust{margin-top:8px;padding:18px 20px;background:#FAF6F0;border-left:4px solid #E86F52;border-radius:16px}
+.why-shear-trust h3{font-family:Fraunces,Georgia,serif;color:#134e4a;font-size:1.35rem;line-height:1.25;margin:0 0 8px}
+.why-shear-trust p{color:#475569;line-height:1.6;margin:0}
+
+.app-coming-soon{cursor:default;color:#134e4a;background:#FAF6F0}
+.site-header .logo,.site-header .header-actions{flex-shrink:0}
+a.brand{white-space:nowrap}
+@media(max-width:480px){
+ .site-header .header-join{padding-inline:12px;font-size:.85rem;min-height:44px;line-height:1.2}
+ .site-header .header-inner{gap:8px}
+ .site-header .logo{gap:8px}
+ .site-header .logo-text strong{font-size:1rem}
+ header .head-links .btn{white-space:nowrap;padding-inline:12px;font-size:.85rem}
+}
+@media(max-width:380px){
+ .site-header .logo-mark,.site-header .logo-mark img{width:40px;height:40px}
+ a.brand{font-size:1.1rem;gap:6px}
+ .shop-header,.header .brand{font-size:1.1rem}
+ a.brand span{font-size:1.1rem}
+ a.brand img{width:36px;height:36px}
+ header .head-links .btn{padding-inline:10px;font-size:.78rem}
+}
+@media(max-width:360px){
+ .site-header .header-join{display:none}
+}
