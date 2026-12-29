@@ -102,3 +102,18 @@
  .st-movement{padding:48px 40px}
 }
 @media(max-width:359px){.st-51-tiles{grid-template-columns:repeat(7,minmax(0,1fr))}}
+
+/* Multi-select: Select all that apply */
+.st-multi-hint{display:inline-block;margin-left:4px;padding:1px 9px;border-radius:999px;background:#fdeee9;color:#b4472f;font-size:.78rem;font-weight:800;line-height:1.5;white-space:nowrap;vertical-align:middle}
+.st-choice-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+@media(min-width:480px){.st-choice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.st-state-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+@media(min-width:600px){.st-state-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.st-state-grid .st-interest{min-height:42px;padding:8px 10px;font-size:.92rem}
+.st-role-field{min-width:0}
+.st-role-field legend{margin-bottom:8px;padding:0}
+.st-board-length{margin-top:10px}
+.st-board-length-label{margin:0 0 6px;color:#fff;font-weight:800;font-size:.92rem}
+.st-board-length-hint{display:inline-block;margin-left:4px;padding:1px 8px;border-radius:999px;background:#ffffff1f;color:#f4a48f;font-size:.76rem;font-weight:800}
+.st-board-length-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.st-board-length-chip{background:#ffffff14;border:1px solid #ffffff33;color:#fffbf5;border-radius:999px;padding:4px 10px;font-weight:700;font-size:.82rem;line-height:1.3}

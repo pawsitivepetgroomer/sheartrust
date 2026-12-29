@@ -185,6 +185,15 @@
 .st-legal .st-facebook a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border:1px solid #1F7A7A40;border-radius:999px;background:#fff;color:#134e4a;text-decoration:none;font-weight:700;font-size:.95rem;line-height:1.3}
 .st-legal .st-facebook a:hover{background:#f4fbf9;text-decoration:underline}
 .st-legal .st-facebook svg{width:20px;height:20px;flex:0 0 auto;fill:#1877F2}
+    .st-multi-group { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 6px; }
+    .st-multi-group legend { color: var(--pine); font-weight: 800; font-size: .95rem; padding: 0; margin: 0 0 6px; }
+    .st-multi-hint { display: inline-block; margin-left: 4px; padding: 1px 8px; border-radius: 999px; background: #fdeee9; color: #b4472f; font-size: .78rem; font-weight: 800; white-space: nowrap; }
+    .st-multi-options { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    @media (min-width: 600px) { .st-multi-options { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .partner-form label.st-multi-option { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 14px; background: #fffbf5; font-weight: 700; cursor: pointer; line-height: 1.3; }
+    .partner-form label.st-multi-option:has(input:checked) { background: #ecfdf8; border-color: #134e4a; }
+    .partner-form .st-multi-option input { width: 18px; height: 18px; min-height: 0; flex: 0 0 18px; padding: 0; margin: 0; accent-color: #134e4a; }
+    .st-multi-option:focus-within { outline: 2px solid #134e4a; outline-offset: 2px; }
   </style>
   <link rel="stylesheet" href="/assets/shear-trust-brand.css" />
 </head>
@@ -220,17 +229,17 @@
             <label for="creator-email">Email (required)
               <input id="creator-email" name="email" type="email" autocomplete="email" required maxlength="254" />
             </label>
-            <label for="creator-category">What You Make (required)
-              <select id="creator-category" name="whatYouMake" required>
-                <option value="">Select what you make</option>
-                <option>Clothes &amp; Smocks</option>
-                <option>Bows &amp; Bandanas</option>
-                <option>Grooming Gear &amp; Cases</option>
-                <option>Salon Decor</option>
-                <option>Education &amp; Templates</option>
-                <option>Other</option>
-              </select>
-            </label>
+            <fieldset class="st-multi-group" id="creator-category" data-multi-name="whatYouMake" data-multi-required="true">
+              <legend>What You Make (required) <span class="st-multi-hint">Select all that apply</span></legend>
+              <div class="st-multi-options">
+                <label class="st-multi-option"><input type="checkbox" name="whatYouMake" value="Clothes &amp; Smocks" /> <span>Clothes &amp; Smocks</span></label>
+                <label class="st-multi-option"><input type="checkbox" name="whatYouMake" value="Bows &amp; Bandanas" /> <span>Bows &amp; Bandanas</span></label>
+                <label class="st-multi-option"><input type="checkbox" name="whatYouMake" value="Grooming Gear &amp; Cases" /> <span>Grooming Gear &amp; Cases</span></label>
+                <label class="st-multi-option"><input type="checkbox" name="whatYouMake" value="Salon Decor" /> <span>Salon Decor</span></label>
+                <label class="st-multi-option"><input type="checkbox" name="whatYouMake" value="Education &amp; Templates" /> <span>Education &amp; Templates</span></label>
+                <label class="st-multi-option"><input type="checkbox" name="whatYouMake" value="Other" /> <span>Other</span></label>
+              </div>
+            </fieldset>
           </div>
           <label for="creator-link">Shop Link URL (required)
             <input id="creator-link" name="shopLink" type="url" inputmode="url" autocomplete="url" placeholder="https://yourshop.com" pattern="https?://.+" title="Enter a full link starting with https:// or http://" required maxlength="500" />
@@ -323,17 +332,17 @@
               <input id="partner-website" name="website" type="text" autocomplete="url" placeholder="https:// or @yourbrand" maxlength="300" />
             </label>
           </div>
-          <label for="partner-interest">Partnership Interest
-            <select id="partner-interest" name="partnershipInterest" required>
-              <option value="">Select a partnership interest</option>
-              <option>Direct Affiliate Program</option>
-              <option>Featured Brand Partner Spot</option>
-              <option>Sponsored Education or Giveaway</option>
-              <option>Member Discount Code</option>
-              <option>Independent Grooming Creator</option>
-              <option>Other</option>
-            </select>
-          </label>
+            <fieldset class="st-multi-group" id="partner-interest" data-multi-name="partnershipInterest" data-multi-required="true">
+            <legend>Partnership Interest <span class="st-multi-hint">Select all that apply</span></legend>
+            <div class="st-multi-options">
+            <label class="st-multi-option"><input type="checkbox" name="partnershipInterest" value="Direct Affiliate Program" /> <span>Direct Affiliate Program</span></label>
+            <label class="st-multi-option"><input type="checkbox" name="partnershipInterest" value="Featured Brand Partner Spot" /> <span>Featured Brand Partner Spot</span></label>
+            <label class="st-multi-option"><input type="checkbox" name="partnershipInterest" value="Sponsored Education or Giveaway" /> <span>Sponsored Education or Giveaway</span></label>
+            <label class="st-multi-option"><input type="checkbox" name="partnershipInterest" value="Member Discount Code" /> <span>Member Discount Code</span></label>
+            <label class="st-multi-option"><input type="checkbox" name="partnershipInterest" value="Independent Grooming Creator" /> <span>Independent Grooming Creator</span></label>
+            <label class="st-multi-option"><input type="checkbox" name="partnershipInterest" value="Other" /> <span>Other</span></label>
+            </div>
+          </fieldset>
           <label for="partner-message">Short Message / What You Offer (optional)
             <textarea id="partner-message" name="message" rows="4" maxlength="2000"></textarea>
           </label>
@@ -467,7 +476,7 @@
               name: value("name"),
               email: value("email"),
               website: value("website"),
-              partnershipInterest: value("partnershipInterest"),
+              partnershipInterest: data.getAll("partnershipInterest").map(function (v) { return String(v).trim(); }).filter(Boolean).join(", "),
               message: value("message"),
               _subject: "Shear Trust Brand Partnership Inquiry",
               _template: "table",
@@ -523,10 +532,15 @@
           var payload = {};
           var missing = false;
           new FormData(form).forEach(function (value, key) {
-            payload[key] = String(value).trim();
+            value = String(value).trim();
+            if (!value) return;
+            payload[key] = payload[key] ? payload[key] + ", " + value : value;
           });
           form.querySelectorAll("[required]").forEach(function (field) {
             if (!payload[field.name]) missing = true;
+          });
+          form.querySelectorAll("[data-multi-required]").forEach(function (group) {
+            if (!payload[group.getAttribute("data-multi-name")]) missing = true;
           });
           if (missing) {
             showError("Please fill in all required fields.");
