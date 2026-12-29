@@ -1,0 +1,56 @@
+/* New model sections, December 2026 */
+.st-hero-brand{font-family:Fraunces,Georgia,serif;font-size:clamp(1.6rem,6vw,2.4rem);letter-spacing:.14em;color:#134e4a;margin-bottom:6px}
+.hero h1.st-hero-title{font-size:clamp(1.7rem,6vw,2.8rem);font-style:italic;font-synthesis:style;color:#E86F52;margin-bottom:8px}
+.hero .st-hero-lede{margin:0 0 8px;color:#134e4a;font-weight:800;font-size:1.15rem}
+.st-hero-tagline{margin:0 0 6px;color:#475569;font-size:.95rem}
+.st-center{margin-inline:auto;text-align:center}
+.st-tagline{font-size:.95rem}
+.st-philosophy{padding-top:28px;padding-bottom:28px}
+.st-philosophy-card{max-width:800px;margin-inline:auto;padding:30px 22px;text-align:center;background:#fffbf5;border:1px solid #eadfce;border-top:4px solid #E86F52;border-radius:24px;box-shadow:0 10px 30px #134e4a10}
+.st-philosophy-card h2{color:#134e4a;font-size:clamp(1.6rem,5vw,2.4rem);margin-bottom:6px;text-wrap:balance}
+.st-philosophy-coral{font-family:Fraunces,Georgia,serif;color:#E86F52;font-size:clamp(1.45rem,4.6vw,2.2rem);line-height:1.2;margin:0 0 18px;text-wrap:balance}
+.st-philosophy-list{max-width:520px;margin:0 auto 18px;color:#334155;font-size:1.02rem}
+.st-coopetition{margin:0;color:#134e4a;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(1.15rem,3.6vw,1.5rem)}
+.st-coopetition span{color:#E86F52}
+.st-pillars{padding-top:28px}
+.st-pillar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.st-pillar-card{padding:18px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;min-width:0}
+.st-pillar-card h3{color:#134e4a;font-size:1.3rem;margin:10px 0 4px}
+.st-pillar-card p{margin:0;font-size:.92rem;line-height:1.4}
+.st-icon{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#eef3f1;color:#1F7A7A}
+.st-icon.coral{background:#fdeee8;color:#E86F52}
+.st-pillars-foot{margin-top:22px;text-align:center}
+.st-serve-grid,.st-opp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.st-serve-card{background:#fff;border:1px solid #1F7A7A22;border-radius:18px;padding:16px 14px;min-width:0}
+.st-serve-card h3,.st-opp-card h3{color:#134e4a;font-size:1.08rem;margin:0 0 4px}
+.st-serve-card p,.st-opp-card p{margin:0;font-size:.92rem;line-height:1.45}
+.st-opp-card{padding:18px 14px;border-top:3px solid #E86F52;box-shadow:0 10px 30px #134e4a10;min-width:0}
+.st-small-note{margin:16px auto 0;max-width:640px;text-align:center;font-size:.85rem;color:#64748b}
+.st-sides-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.st-side-card{padding:24px 22px;display:flex;flex-direction:column;align-items:flex-start;border-top:4px solid #134e4a}
+.st-side-pro{border-top-color:#E86F52}
+.st-side-card h3{color:#134e4a;font-size:1.45rem}
+.st-side-card ul{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:8px;width:100%}
+.st-side-card li{position:relative;padding-left:22px;color:#334155;line-height:1.45}
+.st-side-card li::before{content:"";position:absolute;left:2px;top:.5em;width:8px;height:8px;border-radius:50%;background:#E86F52}
+.st-side-card .btn{margin-top:auto}
+.role-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.role-chip{text-align:center}
+.st-disclaimer{width:min(800px,100% - 32px);margin:0 auto 28px;font-family:Nunito,"Segoe UI",sans-serif}
+.st-disclaimer details{background:#fffbf5;border:1px solid #eadfce;border-radius:16px}
+.st-disclaimer summary{-webkit-tap-highlight-color:transparent;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:12px 18px;cursor:pointer;list-style:none;color:#134e4a;font-weight:800;line-height:1.35;border-radius:16px}
+.st-disclaimer summary::-webkit-details-marker{display:none}
+.st-disclaimer summary::after{content:"";flex:0 0 auto;width:8px;height:8px;border-right:2px solid #E86F52;border-bottom:2px solid #E86F52;transform:translateY(-2px) rotate(45deg);margin-right:3px}
+.st-disclaimer details[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.st-disclaimer summary:focus-visible{outline:3px solid #E86F52;outline-offset:3px}
+.st-disclaimer-text{margin:0 18px;padding:14px 0 8px;border-top:1px solid #eadfce}
+.st-disclaimer-text p{margin:0 0 10px;color:#475569;font-size:.9rem;line-height:1.6}
+#philosophy,#pillars,#serves,#opportunities,#two-sides{scroll-margin-top:calc(var(--header-h) + 12px)}
+@media(min-width:760px){
+ .st-pillar-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ .st-serve-grid,.st-opp-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+ .st-sides-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .st-philosophy-card{padding:40px 42px}
+ .role-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:359px){.st-pillar-grid,.st-serve-grid,.st-opp-grid{grid-template-columns:minmax(0,1fr)}}
