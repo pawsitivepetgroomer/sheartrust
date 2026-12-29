@@ -1,0 +1,104 @@
+/* Opportunity ecosystem sections, December 2026 */
+.st-eco{padding-top:28px;padding-bottom:28px}
+.st-eco [id],#ecosystem,#opportunity-board,#opportunity-profile,#ambassadors,#shear-trust-51,#weekly-campaign,#movement,#founding-members{scroll-margin-top:calc(var(--header-h) + 12px)}
+.st-sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+/* 1. Ecosystem wheel */
+.st-eco-card{max-width:720px;margin-inline:auto;background:#fff;border:1px solid #eadfce;border-radius:24px;padding:22px 12px 20px;box-shadow:0 10px 30px #134e4a10}
+.st-eco-wheel{position:relative;width:100%;max-width:560px;aspect-ratio:1/1.02;margin:0 auto}
+.st-eco-lines{position:absolute;inset:0;width:100%;height:100%}
+.st-eco-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34%;aspect-ratio:1;border-radius:50%;background:#134e4a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;padding:6px;box-shadow:0 8px 24px #134e4a40}
+.st-eco-center strong{font-family:Fraunces,Georgia,serif;font-size:clamp(.78rem,3.6vw,1.25rem);letter-spacing:.04em;line-height:1.1}
+.st-eco-center span{font-size:clamp(.62rem,2.6vw,.9rem);line-height:1.2}
+.st-eco-center .st-eco-coop{color:#f4a48f;font-weight:800;letter-spacing:.06em}
+.st-eco-node{position:absolute;transform:translate(-50%,-50%);width:30%;min-height:52px;display:flex;align-items:center;justify-content:center;text-align:center;background:#eef3f1;border:1px solid #134e4a26;color:#134e4a;font-weight:800;font-size:clamp(.74rem,3.1vw,1rem);line-height:1.2;padding:8px 6px;border-radius:16px;box-shadow:0 4px 12px #134e4a14}
+.st-eco-top{left:50%;top:9%}
+.st-eco-right-top{left:84%;top:30%}
+.st-eco-right-bottom{left:84%;top:70%}
+.st-eco-bottom{left:50%;top:91%}
+.st-eco-left-bottom{left:16%;top:70%}
+.st-eco-left-top{left:16%;top:30%}
+.st-eco-caption{margin:18px auto 0;max-width:520px;text-align:center;color:#334155;font-size:1rem;line-height:1.5}
+/* 2. Opportunity board */
+.st-board{max-width:720px;margin-inline:auto;background:#134e4a;color:#fffbf5;border-radius:24px;padding:22px 18px 8px;box-shadow:0 14px 36px #134e4a33}
+.st-board-head{padding:0 4px 14px;border-bottom:1px solid #fffbf533}
+.st-board .st-board-head h3{color:#fff;font-size:1.45rem;margin:0 0 4px}
+.st-illus-label{margin:0;color:#d7e3e0;font-size:.9rem;line-height:1.45}
+.st-board-list{list-style:none;margin:0;padding:0}
+.st-board-item{display:flex;gap:14px;align-items:flex-start;padding:16px 4px;border-bottom:1px solid #fffbf526}
+.st-board-item:last-child{border-bottom:0}
+.st-board-icon{flex:0 0 44px;width:44px;height:44px;border-radius:12px;background:#ffffff14;color:#7fd1c5;display:grid;place-items:center}
+.st-board-title{margin:0 0 4px;font-weight:800;font-size:1.12rem;line-height:1.3;color:#fff}
+.st-board-tag{margin:0;color:#c9d8d5;font-size:.92rem;line-height:1.45}
+.st-eco-subhead{margin:24px 0 10px;text-align:center;color:#134e4a;font-weight:800;font-size:1.05rem}
+.st-chip-list{list-style:none;margin:0 auto;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:760px}
+.st-chip{background:#fff;border:1px solid #134e4a33;color:#134e4a;border-radius:999px;padding:7px 13px;font-weight:700;font-size:.9rem;line-height:1.3}
+/* 3. Profile */
+.st-profile-card{max-width:680px;margin-inline:auto;background:#134e4a;color:#fffbf5;border-radius:24px;padding:22px 18px;box-shadow:0 14px 36px #134e4a33}
+.st-profile-top{display:flex;gap:14px;align-items:center;padding-bottom:16px;border-bottom:1px solid #fffbf533}
+.st-profile-avatar{flex:0 0 60px;width:60px;height:60px;border-radius:50%;background:#1f7a7a;color:#fff;display:grid;place-items:center;font-family:Fraunces,Georgia,serif;font-size:1.4rem;font-weight:700}
+.st-profile-name{margin:0;font-family:Fraunces,Georgia,serif;font-size:1.6rem;color:#fff;line-height:1.15}
+.st-profile-roles{margin:4px 0 0;color:#e3ecea;font-size:.95rem}
+.st-profile-years{margin:2px 0 0;color:#fff;font-weight:700;font-size:.95rem}
+.st-profile-label{margin:16px 0 10px;font-weight:800;color:#fff;font-size:1.05rem}
+.st-profile-chips{justify-content:flex-start;padding-bottom:16px;border-bottom:1px solid #fffbf533}
+.st-chip-dark{background:#ffffff14;border-color:#ffffff26;color:#fffbf5}
+.st-profile-phil{margin:0 0 14px;font-family:Fraunces,Georgia,serif;font-size:1.25rem;color:#fff}
+.st-profile-note{max-width:680px;margin:18px auto 0;color:#334155;font-size:1.05rem;line-height:1.55}
+/* 4 & 6 tables */
+.st-amb-wrap{max-width:760px;margin-inline:auto;background:#fff;border:1px solid #eadfce;border-radius:20px;overflow:hidden}
+.st-amb-table{width:100%;border-collapse:collapse;font-size:.98rem}
+.st-amb-table th,.st-amb-table td{text-align:left;vertical-align:top;padding:13px 14px;border-bottom:1px solid #eadfce;line-height:1.45}
+.st-amb-table thead th{background:#fffbf5;color:#134e4a;font-size:.9rem;letter-spacing:.02em}
+.st-amb-table tbody th{color:#134e4a;font-weight:800;width:42%}
+.st-amb-table tbody td{color:#334155}
+.st-amb-table tbody tr:last-child th,.st-amb-table tbody tr:last-child td{border-bottom:0}
+.st-week-table tbody th{width:34%;white-space:nowrap}
+.st-week-table tbody td{font-weight:700;color:#134e4a}
+.st-amb-cta{margin-top:20px}
+/* 5. 51 */
+.st-51-card{max-width:760px;margin-inline:auto;background:#fff;border:1px solid #eadfce;border-radius:24px;padding:24px 18px;box-shadow:0 10px 30px #134e4a10}
+.st-51-title{color:#134e4a;font-size:clamp(1.5rem,5vw,2.1rem);margin:0 0 12px}
+.st-51-head{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.st-51-big{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(3.6rem,14vw,5.2rem);line-height:1;color:#1f7a7a}
+.st-51-states{margin:0;font-weight:800;color:#134e4a;font-size:1.15rem}
+.st-51-sub{margin:2px 0 0;color:#475569;font-size:.95rem}
+.st-51-tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px}
+.st-51-tile{aspect-ratio:1;display:grid;place-items:center;background:#eef3f1;border:1px solid #134e4a1f;border-radius:8px;color:#134e4a;font-weight:800;font-size:clamp(.62rem,2.6vw,.85rem)}
+.st-51-note{margin:16px 0 10px;color:#475569;font-size:.95rem;line-height:1.5}
+.st-51-tag{margin:0;color:#134e4a;font-weight:800;font-size:1.1rem;line-height:1.4}
+/* 7. Movement */
+.st-movement{max-width:760px;margin-inline:auto;background:#134e4a;color:#fff;border-radius:28px;padding:36px 20px;text-align:center;box-shadow:0 16px 40px #134e4a40}
+.st-movement .st-movement-eyebrow{margin:0 0 18px;letter-spacing:.12em;font-weight:700;font-size:.9rem;color:#d7e3e0}
+.st-movement h2{color:#fff;font-size:clamp(1.8rem,6.5vw,2.8rem);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.st-movement .st-movement-coral{margin:0;color:#f08a70;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(1.5rem,5.6vw,2.3rem);line-height:1.2;text-wrap:balance}
+.st-movement-rule{border:0;border-top:1px solid #ffffff40;margin:24px auto;width:88%}
+.st-movement .st-movement-verbs{margin:0 0 14px;font-size:1.1rem;line-height:1.5;color:#fff}
+.st-movement .st-movement-text{margin:0 0 18px;font-size:1.02rem;line-height:1.55;color:#eef3f1}
+.st-movement .st-movement-coop{margin:0 0 18px;font-weight:800;font-size:1.2rem;color:#fff}
+.st-movement-coop span{color:#f4a48f}
+.st-movement .st-movement-url{margin:0;color:#d7e3e0;font-size:.95rem}
+/* 8. Founding */
+.st-founding-card{max-width:720px;margin-inline:auto;text-align:center;background:#fffbf5;border:1px solid #eadfce;border-top:4px solid #E86F52;border-radius:24px;padding:28px 20px}
+.st-founding-close{margin:0 0 10px;font-family:Fraunces,Georgia,serif;color:#E86F52;font-size:clamp(1.3rem,4.5vw,1.7rem)}
+.st-founding-card h2{color:#134e4a;margin:0 0 8px}
+.st-founding-invite{margin:0 0 10px;color:#334155;font-size:1.08rem}
+.st-founding-free{margin:0 0 18px;color:#134e4a;font-size:1rem}
+.st-founding-free strong{color:#134e4a}
+.st-founding-note{margin:16px auto 0;max-width:520px;color:#64748b;font-size:.85rem;line-height:1.5}
+/* 9. Form */
+.st-avail-grid{display:flex;flex-wrap:wrap;gap:8px}
+.st-avail-grid .st-interest{min-height:42px;padding:8px 12px;border-radius:999px}
+.st-avail-field .field-note{margin-top:8px}
+.st-consent{border:0;margin:4px 0 0;padding:0;display:grid;gap:8px;min-width:0}
+.st-consent-row{display:flex!important;flex-direction:row!important;align-items:flex-start;gap:10px;font-weight:700;color:#334155;cursor:pointer;line-height:1.4;min-height:44px;padding:6px 0}
+.st-consent-row input{width:20px;height:20px;min-height:0;flex:0 0 20px;margin:2px 0 0;padding:0;accent-color:#134e4a}
+.st-consent-row a{color:#134e4a;text-decoration:underline;text-underline-offset:3px}
+.st-consent-row:focus-within{outline:2px solid #134e4a;outline-offset:2px;border-radius:6px}
+@media(min-width:760px){
+ .st-eco-card{padding:32px 28px 26px}
+ .st-51-tiles{grid-template-columns:repeat(13,minmax(0,1fr));gap:8px}
+ .st-board{padding:26px 26px 10px}
+ .st-profile-card{padding:28px 28px}
+ .st-movement{padding:48px 40px}
+}
+@media(max-width:359px){.st-51-tiles{grid-template-columns:repeat(7,minmax(0,1fr))}}
